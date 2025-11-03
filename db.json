@@ -1,0 +1,40 @@
+{
+  "data": [
+    {
+      "name": "Saurabh Kharate",
+      "email": "saurabhkharate@nimapinfotech.com",
+      "mobileNo": [
+        "1234512345"
+      ],
+      "social": {
+        "facebook": "saurabhk",
+        "instagram": "kharate"
+      },
+      "id": "ac8e"
+    },
+    {
+      "id": "3340",
+      "name": "prathmesh",
+      "email": "a@123",
+      "mobileNo": [
+        "1234512345"
+      ],
+      "social": {
+        "facebook": "saurabhk",
+        "instagram": "skharate"
+      }
+    },
+    {
+      "id": "3aac",
+      "name": "prathmesh",
+      "email": "a@123",
+      "mobileNo": [
+        "1234512345"
+      ],
+      "social": {
+        "facebook": "ninad samant",
+        "instagram": "kharate"
+      }
+    }
+  ]
+}
